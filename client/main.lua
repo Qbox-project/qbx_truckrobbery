@@ -48,9 +48,10 @@ local function lootTruck()
             }
         }) then
             local success = lib.callback.await('qbx_truckrobbery:server:giveReward')
-            if not success then return end
-            SetPedComponentVariation(cache.ped, 5, 45, 0, 2)
-            resetMission()
+            if success then
+                SetPedComponentVariation(cache.ped, 5, 45, 0, 2)
+                resetMission()
+            end
         end
         looting = false
     end)
