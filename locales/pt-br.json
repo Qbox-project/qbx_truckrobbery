@@ -2,7 +2,6 @@
     "error": {
         "activation_cost": "Você precisa de R$%s para aceitar esta missão...",
         "get_out_water": "Você precisa sair da água antes de plantar a bomba...",
-        "guards_dead": "Todos os guardas devem estar mortos para colocar a bomba...",
         "truck_moving": "Você não pode roubar um veículo enquanto ele está em movimento...",
         "missing_bomb": "Parece que você não tem uma bomba...",
         "active_police": "Você precisa de pelo menos %s policiais para ativar esta missão...",
