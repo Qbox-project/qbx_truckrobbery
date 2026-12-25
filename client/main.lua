@@ -3,6 +3,7 @@ local sharedConfig = require 'config.shared'
 local truckBlip
 local truck
 local area
+local missionPoint
 local dealer
 local c4Prop
 
@@ -15,11 +16,22 @@ AddEventHandler('onResourceStop', function(resource)
 end)
 
 local function resetMission()
-    RemoveBlip(truckBlip)
-    RemoveBlip(area)
+    if truckBlip then
+        RemoveBlip(truckBlip)
+        truckBlip = nil
+    end
+    if area then
+        RemoveBlip(area)
+        area = nil
+    end
+    if missionPoint then
+        missionPoint:remove()
+        missionPoint = nil
+    end
 end
 
 RegisterNetEvent('qbx_truckrobbery:client:missionEnded', resetMission)
+RegisterNetEvent('QBCore:Client:OnPlayerUnload', resetMission)
 
 local function lootTruck()
     local looting = true
@@ -122,18 +134,22 @@ RegisterNetEvent('qbx_truckrobbery:client:missionStarted', function(vehicleSpawn
 		coords = vehicleSpawnCoords,
 		distance = 250,
 	})
+	missionPoint = point
 
 	function point:onEnter()
 		local netId = lib.callback.await('qbx_truckrobbery:server:spawnVehicle', false, vehicleSpawnCoords)
 		lib.waitFor(function()
+			if missionPoint ~= point then return true end
 			if NetworkDoesEntityExistWithNetworkId(netId) then
 				truck = NetToVeh(netId)
 				return truck
 			end
 		end, locale('error.no_truck_spawned'))
+		if missionPoint ~= point then return end
 
 		exports.qbx_core:Notify(locale('info.truck_spotted'), 'inform')
 		RemoveBlip(area)
+		area = nil
 
 		truckBlip = AddBlipForEntity(truck)
 		SetBlipSprite(truckBlip, 67)
@@ -146,6 +162,7 @@ RegisterNetEvent('qbx_truckrobbery:client:missionStarted', function(vehicleSpawn
 		EndTextCommandSetBlipName(truckBlip)
 		PlaySoundFrontend(-1, 'Mission_Pass_Notify', 'DLC_HEISTS_GENERAL_FRONTEND_SOUNDS', false)
 		point:remove()
+		missionPoint = nil
 	end
 end)
 
