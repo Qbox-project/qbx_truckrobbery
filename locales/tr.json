@@ -26,6 +26,8 @@
     "looting_truck": "Kamyon yağmalanıyor...",
     "alert_title": "Zırhlı Kamyon Soygunu Girişimi",
     "alert_desc": "Bir zırhlı kamyon soyguna uğruyor!",
+    "mission_started": "Zırhlı kamyonu bulmak için belirtilen konuma git",
+    "truck_blip": "Zırhlı Kamyon",
     "truck_spotted": "Kamyon fark edildi! Başkaları gelmeden hemen oraya git!"
   }
 }

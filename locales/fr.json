@@ -26,6 +26,8 @@
         "looting_truck": "Pillage du camion...",
         "alert_title": "Braquage de Transport de Fonds",
         "alert_desc": "Un Transport de Fonds se fait braquer!",
+        "mission_started": "Rendez-vous à l'endroit indiqué pour trouver le camion blindé",
+        "truck_blip": "Camion blindé",
         "truck_spotted": "Le camion a été repéré ! Rejoignez-le avant que quelqu'un d'autre ne le fasse !"
     }
 }

@@ -26,6 +26,8 @@
         "looting_truck": "Saqueando el camión...",
         "alert_title": "Intento de robo a camión blindado",
         "alert_desc": "¡Un camión blindado está siendo robado!",
+        "mission_started": "Ve a la ubicación indicada para encontrar el camión blindado",
+        "truck_blip": "Camión blindado",
         "truck_spotted": "¡Camión localizado! ¡Ve antes que nadie!"
     }
 }

@@ -26,6 +26,8 @@
         "looting_truck": "Lastwagen wird ausgeraubt...",
         "alert_title": "Versuch eines Überfalls auf einen gepanzerten Lastwagen",
         "alert_desc": "Ein gepanzerter Lastwagen wird ausgeraubt!",
+        "mission_started": "Begib dich zum angegebenen Standort, um den gepanzerten Lastwagen zu finden",
+        "truck_blip": "Gepanzerter Lastwagen",
         "truck_spotted": "Der Lastwagen wurde gesichtet! Geh hin, bevor es jemand anderes tut!"
     }
 }

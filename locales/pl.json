@@ -26,6 +26,8 @@
     "looting_truck": "Okradanie pojazdu...",
     "alert_title": "Próba napadu na opancerzony pojazd",
     "alert_desc": "Opancerzony pojazd jest okradany!",
+    "mission_started": "Udaj się w wyznaczone miejsce, aby znaleźć opancerzony pojazd",
+    "truck_blip": "Opancerzony pojazd",
     "truck_spotted": "Pojazd został zauważony! Dotrzyj do niego przed innymi!"
   }
 }

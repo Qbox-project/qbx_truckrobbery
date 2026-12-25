@@ -26,6 +26,8 @@
         "looting_truck": "De vrachtwagen plunderen...",
         "alert_title": "Poging tot overval op gepantserde vrachtwagens",
         "alert_desc": "Een pantserwagen wordt beroofd!",
+        "mission_started": "Ga naar de aangegeven locatie om de gepantserde vrachtwagen te vinden",
+        "truck_blip": "Gepantserde vrachtwagen",
         "truck_spotted": "De vrachtwagen is gespot! Ga erheen voordat iemand anders het doet!"
     }
 }
