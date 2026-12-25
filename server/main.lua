@@ -144,7 +144,7 @@ RegisterNetEvent('qbx_truckrobbery:server:plantedBomb', function()
 	local source = source
 	local player = exports.qbx_core:GetPlayer(source)
 	if not player or player.PlayerData.job.type == 'leo' or not truck or not DoesEntityExist(truck) then return end
-	if not isNear(source, GetEntityCoords(truck), 6.0) then return end
+	if not isNear(source, GetEntityCoords(truck), 8.0) then return end
 	if truckState ~= TruckState.PLANTABLE then return end
 	if not exports.ox_inventory:RemoveItem(source, sharedConfig.bombItem, 1) then return end
     exports.qbx_core:Notify(source, locale('info.bomb_timer', config.timeToDetonation))
