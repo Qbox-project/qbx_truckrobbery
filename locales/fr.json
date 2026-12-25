@@ -1,6 +1,6 @@
 {
     "error": {
-        "activation_cost": "Vous avez besoin de $ %{cost} en banque pour accepter la mission...",
+        "activation_cost": "Vous avez besoin de $%s en banque pour accepter la mission...",
         "get_out_water": "Sortez de l'eau...",
         "truck_moving": "Vous ne pouvez pas braquer un camion en mouvement...",
         "missing_bomb": "It appears you don't have a bomb...",
