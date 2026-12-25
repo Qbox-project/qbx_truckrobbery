@@ -138,14 +138,19 @@ RegisterNetEvent('qbx_truckrobbery:client:missionStarted', function(vehicleSpawn
 
 	function point:onEnter()
 		local netId = lib.callback.await('qbx_truckrobbery:server:spawnVehicle', false, vehicleSpawnCoords)
-		lib.waitFor(function()
+		-- an uncaught error in here stops every point of this resource
+		local found = netId and pcall(lib.waitFor, function()
 			if missionPoint ~= point then return true end
 			if NetworkDoesEntityExistWithNetworkId(netId) then
 				truck = NetToVeh(netId)
 				return truck
 			end
-		end, locale('error.no_truck_spawned'))
+		end, nil, 10000)
 		if missionPoint ~= point then return end
+		if not found then
+			exports.qbx_core:Notify(locale('error.no_truck_spawned'), 'error')
+			return
+		end
 
 		exports.qbx_core:Notify(locale('info.truck_spotted'), 'inform')
 		RemoveBlip(area)
