@@ -6,7 +6,8 @@
         "missing_bomb": "It appears you don't have a bomb...",
         "active_police": "Il faut au moins %s policiers pour activer la mission...",
         "already_active": "Quelqu'un est déjà en train de faire cette mission...",
-        "no_truck_spawned": "It looks like there is an issue spawning the armored truck..."
+        "no_truck_spawned": "It looks like there is an issue spawning the armored truck...",
+        "truck_escaped": "Le camion s'est échappé ! Mission échouée."
     },
     "success": {
         "looted": "Vous avez pris sacs de cash du camion"
