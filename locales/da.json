@@ -26,6 +26,8 @@
         "looting_truck": "Plyndrer lastbilen...",
         "alert_title": "Røveriforsøg på pansret lastbil",
         "alert_desc": "En pansret lastbil bliver røvet!",
+        "mission_started": "Tag til det angivne sted for at finde den pansrede lastbil",
+        "truck_blip": "Pansret lastbil",
         "truck_spotted": "Lastbilen er blevet spottet! Kom til den, før nogen andre gør det!"
     }
 }

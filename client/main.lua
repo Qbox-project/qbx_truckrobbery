@@ -120,7 +120,7 @@ local function plantBomb()
 end
 
 RegisterNetEvent('qbx_truckrobbery:client:missionStarted', function(vehicleSpawnCoords)
-	exports.qbx_core:Notify('Go to the designated location to find the bank truck')
+	exports.qbx_core:Notify(locale('info.mission_started'))
 	config.emailNotification()
 
 	area = AddBlipForRadius(vehicleSpawnCoords.x, vehicleSpawnCoords.y, vehicleSpawnCoords.z, 250.0)
@@ -163,7 +163,7 @@ RegisterNetEvent('qbx_truckrobbery:client:missionStarted', function(vehicleSpawn
 		SetBlipRoute(truckBlip, true)
 		SetBlipRouteColour(truckBlip, config.routeColor)
 		BeginTextCommandSetBlipName('STRING')
-		AddTextComponentString('Armored Truck')
+		AddTextComponentString(locale('info.truck_blip'))
 		EndTextCommandSetBlipName(truckBlip)
 		PlaySoundFrontend(-1, 'Mission_Pass_Notify', 'DLC_HEISTS_GENERAL_FRONTEND_SOUNDS', false)
 		point:remove()

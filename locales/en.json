@@ -26,6 +26,8 @@
         "looting_truck": "Looting the truck...",
         "alert_title": "Armored Truck Robbery Attempt",
         "alert_desc": "An Armored Truck is being robbed!",
+        "mission_started": "Go to the designated location to find the bank truck",
+        "truck_blip": "Armored Truck",
         "truck_spotted": "The truck has been spotted! Get to it before anyone else does!"
     }
 }

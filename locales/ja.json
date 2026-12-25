@@ -26,6 +26,8 @@
         "looting_truck": "トラックを略奪中...",
         "alert_title": "装甲トラック強盗の試み",
         "alert_desc": "装甲トラックが強盗されています！",
+        "mission_started": "指定された場所へ行き、装甲トラックを見つけてください",
+        "truck_blip": "装甲トラック",
         "truck_spotted": "トラックを発見しました！誰よりも先に向かえ！"
     }
 }

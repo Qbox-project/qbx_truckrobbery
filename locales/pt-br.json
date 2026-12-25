@@ -27,6 +27,8 @@
         "looting_truck": "Saqueando o caminhão...",
         "alert_title": "Tentativa de Roubo de Caminhão Blindado",
         "alert_desc": "Um caminhão blindado está sendo roubado!",
+        "mission_started": "Vá até o local indicado para encontrar o caminhão blindado",
+        "truck_blip": "Caminhão Blindado",
         "truck_spotted": "O caminhão foi avistado! Chegue até ele antes que mais alguém o faça!"
     }
 }
