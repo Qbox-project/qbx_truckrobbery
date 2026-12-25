@@ -165,7 +165,7 @@ end)
 lib.callback.register('qbx_truckrobbery:server:giveReward', function(source)
 	local player = exports.qbx_core:GetPlayer(source)
 	if not player or player.PlayerData.job.type == 'leo' or not truck or not DoesEntityExist(truck) then return end
-	if not isNear(source, GetEntityCoords(truck), 6.0) then return end
+	if not isNear(source, GetEntityCoords(truck), 8.0) then return end
 	if truckState ~= TruckState.LOOTABLE then return end
 	truckState = TruckState.LOOTED
 	Entity(truck).state:set('truckstate', TruckState.LOOTED, true)
