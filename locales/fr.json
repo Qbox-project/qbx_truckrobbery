@@ -10,7 +10,7 @@
         "truck_escaped": "Le camion s'est échappé ! Mission échouée."
     },
     "success": {
-        "looted": "Vous avez pris sacs de cash du camion"
+        "looted": "Vous avez pris des sacs de cash dans le camion"
     },
     "mission": {
         "ask_for_mission": "Accepter la mission",

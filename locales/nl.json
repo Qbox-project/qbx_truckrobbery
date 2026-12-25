@@ -13,7 +13,7 @@
         "looted": "Je hebt de vrachtwagen met succes geplunderd"
     },
     "mission": {
-        "ask_for_mission": "Vraag om een ​​missie",
+        "ask_for_mission": "Vraag om een missie",
         "sender": "De baas",
         "subject": "Nieuw doel",
         "message": "Dus je bent geïnteresseerd om wat geld te verdienen, hè? Goed. Ik stuur je nu de locatie. Je kunt maar beter opschieten voordat iemand anders deze vrachtwagen als eerste raakt!"
@@ -21,7 +21,7 @@
     "info": {
         "plant_bomb": "Plant de bom",
         "planting_bomb": "Het plaatsen van de bom...",
-        "bomb_timer": "Timer ingesteld op %s seconden! Blijf duidelijk!",
+        "bomb_timer": "Timer ingesteld op %s seconden! Blijf uit de buurt!",
         "loot_truck": "Plunder de vrachtwagen",
         "looting_truck": "De vrachtwagen plunderen...",
         "alert_title": "Poging tot overval op gepantserde vrachtwagens",
