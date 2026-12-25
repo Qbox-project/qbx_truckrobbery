@@ -3,10 +3,10 @@
         "activation_cost": "Vous avez besoin de $%s en banque pour accepter la mission...",
         "get_out_water": "Sortez de l'eau...",
         "truck_moving": "Vous ne pouvez pas braquer un camion en mouvement...",
-        "missing_bomb": "It appears you don't have a bomb...",
+        "missing_bomb": "On dirait que vous n'avez pas de bombe...",
         "active_police": "Il faut au moins %s policiers pour activer la mission...",
         "already_active": "Quelqu'un est déjà en train de faire cette mission...",
-        "no_truck_spawned": "It looks like there is an issue spawning the armored truck...",
+        "no_truck_spawned": "On dirait qu'il y a un problème avec l'apparition du camion blindé...",
         "truck_escaped": "Le camion s'est échappé ! Mission échouée."
     },
     "success": {
@@ -22,10 +22,10 @@
         "plant_bomb": "Poser la bombe",
         "planting_bomb": "Pose la bombe...",
         "bomb_timer": "La bombe explosera dans %s Secondes",
-        "loot_truck": "Loot the Truck",
-        "looting_truck": "Looting the Truck...",
+        "loot_truck": "Piller le camion",
+        "looting_truck": "Pillage du camion...",
         "alert_title": "Braquage de Transport de Fonds",
         "alert_desc": "Un Transport de Fonds se fait braquer!",
-        "truck_spotted": "The truck has been spotted! Get to it before anyone else does!"
+        "truck_spotted": "Le camion a été repéré ! Rejoignez-le avant que quelqu'un d'autre ne le fasse !"
     }
 }
