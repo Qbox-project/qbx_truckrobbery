@@ -89,8 +89,9 @@ local function spawnGuardInSeat(seat, weapon)
 end
 
 lib.callback.register('qbx_truckrobbery:server:spawnVehicle', function(source)
-	if not isMissionOwner(source) or isMissionAvailable or truck or spawning or not missionSpawn then return end
+	if not isMissionOwner(source) or isMissionAvailable or spawning or not missionSpawn then return end
 	if not isNear(source, missionSpawn.xyz, 300.0) then return end
+	if truck then return DoesEntityExist(truck) and NetworkGetNetworkIdFromEntity(truck) or nil end
 
     spawning = true
     local missionId = missionSequence
